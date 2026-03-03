@@ -5,24 +5,16 @@ public class week1 {
         
         Scanner sc = new Scanner(System.in);
         
-        // Taking user input
-        System.out.print("Enter first number: ");
-        float number1 = sc.nextFloat();
+        // Taking perimeter input
+        System.out.print("Enter the perimeter of the square: ");
+        double perimeter = sc.nextDouble();
         
-        System.out.print("Enter second number: ");
-        float number2 = sc.nextFloat();
+        // Calculating side
+        double side = perimeter / 4;
         
-        // Performing operations
-        float addition = number1 + number2;
-        float subtraction = number1 - number2;
-        float multiplication = number1 * number2;
-        float division = number1 / number2;
-        
-        // Printing results
-        System.out.println("The addition, subtraction, multiplication, and division value of 2 numbers "
-                + number1 + " and " + number2 + " is "
-                + addition + ", " + subtraction + ", "
-                + multiplication + ", and " + division);
+        // Printing result
+        System.out.println("The length of the side is " + side + 
+                           " whose perimeter is " + perimeter);
         
         sc.close();
     }
