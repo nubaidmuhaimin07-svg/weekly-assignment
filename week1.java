@@ -5,16 +5,18 @@ public class week1 {
         
         Scanner sc = new Scanner(System.in);
         
-        // Taking perimeter input
-        System.out.print("Enter the perimeter of the square: ");
-        double perimeter = sc.nextDouble();
+        // Taking Celsius input
+        System.out.print("Enter temperature in Celsius: ");
+        double celsius = sc.nextDouble();
         
-        // Calculating side
-        double side = perimeter / 4;
+        // Converting to Fahrenheit
+        double fahrenheitResult = (celsius * 9/5) + 32;
         
         // Printing result
-        System.out.println("The length of the side is " + side + 
-                           " whose perimeter is " + perimeter);
+        System.out.println("The " + celsius + 
+                           " celsius is " + 
+                           fahrenheitResult + 
+                           " fahrenheit");
         
         sc.close();
     }
